@@ -1,0 +1,137 @@
+
+/* ===== Navigation Bar ===== */
+nav {
+    position: sticky;
+    top: 0;
+    background-color: lightblue;
+    color: black;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    transition: all 0.3s ease;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #0077b6;
+}
+
+/* Hamburger Menu */
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+/* ===== Education Section (with logos) ===== */
+#education {
+    background-color: #0f1117;
+    color: #e0e0e0;
+    padding: 60px 40px;
+    border-radius: 16px;
+    max-width: 900px;
+    margin: 60px auto;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.8;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+#education h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #00bcd4;
+    text-align: center;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.education-item {
+    background-color: #1a1d24;
+    border-left: 4px solid #00bcd4;
+    padding: 25px 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.education-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.edu-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 2px solid #00bcd4;
+    background-color: #0f1117;
+    margin-bottom: 15px;
+}
+
+.education-item h3 {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.education-item p {
+    font-size: 0.95rem;
+    color: #c9c9c9;
+    margin: 8px 0;
+}
+
+.education-item a {
+    color: #00bcd4;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.education-item a:hover {
+    color: #66ffff;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #education {
+        padding: 40px 20px;
+    }
+
+    .edu-img {
+        width: 90px;
+        height: 90px;
+    }
+
+    #education h2 {
+        font-size: 1.6rem;
+    }
+
+    .education-item h3 {
+        font-size: 1.1rem;
+    }
+}

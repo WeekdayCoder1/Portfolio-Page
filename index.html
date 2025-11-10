@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===== Navigation Bar ===== -->
+    <nav>
+        <div class="nav-container">
+            <h2 class="logo">My Portfolio</h2>
+
+            <!-- Hamburger Menu Button -->
+            <button class="menu-toggle" aria-label="Menu Button">☰</button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="education.html" target="_blank">Education</a></li>
+                <li><a href="skills.html" target="_blank">Skills</a></li>
+                <li><a href="contact" target="_blank">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <hr>
+
+    <!-- ===== Home Section ===== -->
+    <section id="Home" class="hero">
+        <div class="hero-text">
+            <h1>Welcome to My Portfolio Page</h1>
+            <p>
+                I’m a passionate Computer Science student, constantly exploring new technologies, improving my skills,
+                and building creative solutions through code. This portfolio showcases my educational journey,
+                technical expertise, and projects that reflect my growth in the field.
+            </p>
+        </div>
+
+        <div class="hero-img">
+            <img src="pfp.jpg" alt="My Profile Picture" class="home-img">
+        </div>
+    </section>
+
+    <script>
+        // ===== Mobile Menu Toggle =====
+        const toggleBtn = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

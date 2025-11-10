@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
+    <link rel="stylesheet" href="skills.css">
+</head>
+
+<body>
+    <!-- ===== Navigation Bar ===== -->
+    <nav>
+        <div class="nav-container">
+            <h2 class="logo">MyPortfolio</h2>
+            <button class="menu-toggle" aria-label="Menu Button">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html" target="_blank">Home</a></li>
+                <li><a href="education.html" target="_blank">Education</a></li>
+                <li><a href="skills.html" class="active">Skills</a></li>
+                <li><a href="#contact" target="_blank">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <hr>
+
+    <!-- ===== Skills Section ===== -->
+    <section id="skills" class="skills-section">
+        <h1>My Skills</h1>
+
+        <!-- Front-End Development -->
+        <div class="skill-card fade-in">
+            <h2>Front-End Development</h2>
+            <p>
+                I specialize in building clean, responsive, and visually appealing web interfaces using HTML, CSS, and
+                JavaScript.
+                You can check out my portfolio’s home page as an example of my work.
+            </p>
+            <a href="index.html" class="skill-link" target="_blank">Home Page</a>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="skill-card fade-in">
+            <h2>Video Editing</h2>
+            <p>
+                I create engaging and visually dynamic videos using tools like VN and CapCut.
+                Below is one of my edited videos showcasing storytelling and visual rhythm.
+            </p>
+            <div class="video-container">
+                <video src="edit1.mp4" controls height="500px" width="200px">
+            </div>
+        </div>
+
+        <!-- Photography -->
+        <div class="skill-card fade-in">
+            <h2>Photography</h2>
+            <p>
+                Photography allows me to express creativity and capture unique perspectives through composition and
+                lighting.
+                Here are a few of my favorite clicks:
+            </p>
+            <div class="photo-gallery">
+                <Span><img src="Pic1.jpg" alt="Picture 1" height="400" width="300"></Span>
+                <span><img src="Pic2.jpg" alt="Picture 2" height="400" width="400"></span>
+                <span><img src="Pic3.jpg" alt="Picture 3" height="400" width="400"></span>
+            </div>
+        </div>
+
+        <!-- Communication Skills -->
+        <div class="skill-card fade-in">
+            <h2>Communication Skills</h2>
+            <p>
+                I possess strong verbal and written communication skills, allowing me to collaborate effectively,
+                lead discussions, and present ideas confidently in both academic and professional environments.
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // ===== Mobile Menu Toggle =====
+        const toggleBtn = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // ⚡ ===== Scroll Animation Script =====
+        const fadeElems = document.querySelectorAll('.fade-in');
+
+        const appearOptions = {
+            threshold: 0.2,   // triggers when 20% of element is visible
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            });
+        }, appearOptions);
+
+        fadeElems.forEach(elem => {
+            appearOnScroll.observe(elem);
+        });
+    </script>
+</body>
+
+</html>
